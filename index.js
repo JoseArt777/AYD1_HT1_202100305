@@ -6,8 +6,8 @@ app.get('/api/info', (req, res) => {
     res.json({
         estudiante: 'José Alexander López',
         carnet: '202100305',
-        cancionFavorita: 'BYE BYE',
-        version: 'v1.0.0'
+        cancionFavorita: 'CINEMA',
+        version: 'v1.0.1'
     });
 });
 
